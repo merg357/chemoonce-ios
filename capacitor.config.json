@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.chemoonce",
+  "appName": "ChemoOnce",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
